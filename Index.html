@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARA SARA MINHA PRINCESA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0f1016;
+            color: #e1e1e6;
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Fundo com corações flutuantes suaves */
+        .bg-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .floating-heart {
+            position: absolute;
+            color: rgba(255, 75, 110, 0.15);
+            font-size: 20px;
+            animation: floatUp 10s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) scale(0.8);
+                opacity: 0;
+            }
+            50% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.2);
+                opacity: 0;
+            }
+        }
+
+        /* Container principal estilo Glassmorphism */
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 90%;
+            max-width: 650px;
+            background: rgba(20, 21, 30, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 75, 110, 0.2);
+            border-radius: 24px;
+            padding: 40px 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 
+                        0 0 30px rgba(255, 75, 110, 0.1);
+            margin: 30px 0;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255, 75, 110, 0.1);
+            color: #ff4b6e;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 75, 110, 0.3);
+            box-shadow: 0 0 15px rgba(255, 75, 110, 0.2);
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.2rem;
+            color: #ff758c;
+            line-height: 1.2;
+            text-shadow: 0 0 20px rgba(255, 117, 140, 0.4);
+        }
+
+        .letter-content {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #c5c5d2;
+            text-align: justify;
+        }
+
+        .letter-content p {
+            margin-bottom: 20px;
+        }
+
+        .letter-content p:last-child {
+            margin-bottom: 0;
+            text-align: center;
+            font-weight: 500;
+            color: #ff758c;
+            font-size: 1.1rem;
+            margin-top: 30px;
+        }
+
+        /* Detalhe de divisor elegante */
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ff4b6e, transparent);
+            margin: 25px auto;
+            border-radius: 2px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px 20px;
+            }
+            h1 {
+                font-size: 2.5rem;
+            }
+            .letter-content {
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Fundo animado com corações -->
+    <div class="bg-hearts" id="bgHearts"></div>
+
+    <div class="container">
+        <header>
+            <div class="badge">❤️ 7 Meses Juntos</div>
+            <h1>PARA SARA MINHA PRINCESA</h1>
+            <div class="divider"></div>
+        </header>
+
+        <div class="letter-content">
+            <p>Feliz 7 meses, meu amor. ❤️</p>
+            <p>Às vezes eu paro pra pensar em tudo que a gente viveu até aqui e parece que foi ontem que você entrou na minha vida, mas ao mesmo tempo parece que eu te conheço há muito mais tempo. Você conseguiu ocupar um lugar em mim que ninguém nunca ocupou. Hoje eu não consigo imaginar meus dias sem você, sem as nossas conversas, as nossas risadas, as nossas implicâncias e até os momentos difíceis que a gente enfrentou juntos.</p>
+            <p>Eu queria que você soubesse o quanto sou grato por ter você na minha vida. Obrigado por me amar, por cuidar de mim, por acreditar na gente e por nunca deixar de segurar minha mão, mesmo quando a distância aperta ou quando as coisas ficam mais complicadas. Você é o meu lugar de paz, a pessoa que faz meu coração ficar tranquilo só por existir.</p>
+            <p>Nesses 7 meses eu aprendi que amar alguém não é só dizer "eu te amo". É escolher essa pessoa todos os dias, é cuidar, respeitar, apoiar, ouvir, estar presente e fazer o possível para ver ela feliz. E é exatamente isso que eu quero fazer com você. Quero continuar sendo alguém que te faz sorrir, que te dá segurança, que te abraça mesmo quando só pode ser por palavras.</p>
+            <p>Eu prometo que vou fazer de tudo pelo meu amorzinho. Vou lutar pela gente, vou cuidar de você, vou tentar ser melhor a cada dia e nunca deixar você duvidar do tamanho do meu amor. Nem sempre vou acertar, porque sou humano, mas uma coisa eu quero que você tenha certeza: eu sempre vou dar o meu melhor por nós. Você vale cada esforço, cada espera e cada sonho que eu carrego no coração. ❤️</p>
+            <p>Eu amo imaginar o nosso futuro. Penso no dia em que a distância vai acabar, que eu vou poder olhar nos seus olhos todos os dias, te abraçar sem hora pra soltar, dormir e acordar ao seu lado, construir nossa casa, nossa família e viver tudo aquilo que hoje a gente só consegue imaginar. Esse sonho ficou ainda mais bonito porque é com você.</p>
+            <p>Obrigado por ser quem você é. Obrigado por iluminar minha vida, por fazer eu me sentir amado e por transformar dias comuns em lembranças especiais. Você é o maior presente que Deus poderia ter colocado no meu caminho, e eu peço todos os dias que Ele continue abençoando a nossa história. 🤍</p>
+            <p>Eu te amo mais do que qualquer texto consegue explicar. E vou continuar demonstrando esse amor todos os dias, nas pequenas e nas grandes coisas, porque você merece o mundo inteiro. Que esses 7 meses sejam só o começo de uma vida inteira juntos.<br><br>Feliz 7 meses, minha princesa. Eu te amo infinitamente. ❤️🥹♾️</p>
+        </div>
+    </div>
+
+    <script>
+        // Script simples para gerar corações flutuantes no fundo
+        const bgHearts = document.getElementById('bgHearts');
+        const heartSymbols = ['❤️', '🤍', '✨', '💖'];
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('floating-heart');
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = (Math.random() * 5 + 7) + 's';
+            heart.style.fontSize = (Math.random() * 10 + 15) + 'px';
+            heart.innerHTML = heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
+            bgHearts.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 12000);
+        }
+
+        setInterval(createHeart, 600);
+    </script>
+</body>
+</html>
